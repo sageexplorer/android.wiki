@@ -1,7 +1,6 @@
 # CPSC 544
-## Project 1 - Software Engineering Process & Android App Development
+**Tools for Project 1 - Software Engineering Process & Android App Development**
 ---
-## Tools:
 
 ### Slack
 * Day to Day Communication
