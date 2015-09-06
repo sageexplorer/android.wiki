@@ -1,10 +1,17 @@
-Welcome to the android wiki!
+# CPSC 544
+## Project 1 - Software Engineering Process & Android App Development
+---
+## Tools:
 
-# Process
-Is this a better place to keep the process?  Still trying to figure out where we will spend more time - perhaps in Rally? 
+### Slack
+* Day to Day Communication
+* Q&A
+* Daily Scrum Meetings
 
-# Code
-Surely we will keep the Code here in GitHub
+### Google Docs
+* The process.
+* Is Github a better place for the process?  I like Google Docs for concurrent authoring.
 
-# User Stories and Iterations
-This will stay in Rally
+### Rally
+* User Stories
+* Iteration Planning
